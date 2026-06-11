@@ -395,8 +395,8 @@ exports[`buildCellOutputs > keeps exception marimo-error with raising_cell even 
   {
     "items": [
       {
-        "data": "ZeroDivisionError: division by zero (raised in cell: raising-cell-id)",
-        "mime": "application/vnd.code.notebook.stderr",
+        "data": "{"name":"ZeroDivisionError","message":"ZeroDivisionError: division by zero (raised in cell: raising-cell-id)"}",
+        "mime": "application/vnd.code.notebook.error",
       },
     ],
     "metadata": {
@@ -422,11 +422,8 @@ exports[`buildCellOutputs > keeps marimo-error rule violations even when a trace
   {
     "items": [
       {
-        "data": "This cell redefines variables from other cells.
-
-'x' was also defined by:
-  • other-cell-id",
-        "mime": "application/vnd.code.notebook.stderr",
+        "data": "{"name":"multiple-defs","message":"This cell redefines variables from other cells.\\n\\n'x' was also defined by:\\n  • other-cell-id"}",
+        "mime": "application/vnd.code.notebook.error",
       },
     ],
     "metadata": {
@@ -452,8 +449,8 @@ exports[`buildCellOutputs > keeps strict-exception marimo-error even when a trac
   {
     "items": [
       {
-        "data": "Strict execution error: name 'x' is not defined (ref: x, cell: blamed-cell-id)",
-        "mime": "application/vnd.code.notebook.stderr",
+        "data": "{"name":"strict-exception","message":"Strict execution error: name 'x' is not defined (ref: x, cell: blamed-cell-id)"}",
+        "mime": "application/vnd.code.notebook.error",
       },
     ],
     "metadata": {
